@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for the Hero Section on welcome.blade.php */
+/* Removed background-image from here, it's now inline in Blade for robustness */
+.hero-background {
+    position: relative; /* Still needed for overlay positioning */
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4); /* Dark overlay for text readability */
+    z-index: 1; /* Ensure overlay is above background, below content */
+}
+
+/* You can remove .hero-content if not using it for specific styling */
+/* The general content positioning is handled by Tailwind classes directly on the div */
+/* .hero-content {
+    position: relative;
+    z-index: 2;
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+} */
